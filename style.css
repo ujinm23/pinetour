@@ -368,13 +368,31 @@
 }
 .header-container {
   width: 336px;
-  height: 20px;
+  height: 22px;
 
 }
 .item-container {
-    width: 336px;
+  width: 336px;
   height: 20px;
-
+  justify-content: space-around;
+  display: flex;
+}
+.item-container1 {
+  justify-content: space-around;
+  display: flex;
+  width: 336px;
+  height: 34px;
+}
+.between {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.popular {
+  width: 91px;
+  height: 27px;
+  background-color: #6972B5;
+  border-radius: 15px;
 }
 .image1 {
   content: url("images/Frame\ 176.png");
