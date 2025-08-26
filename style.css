@@ -22,7 +22,7 @@
   font-size: 14px;
 }
 .flex {
-  display: flex;
+  flex-direction: row;
 }
 .montserrat {
   font-family: "Montserrat", sans-serif;
