@@ -129,21 +129,46 @@
   background-image: url(images/1.png);
   background-size: cover;
   text-align: center;
+  position: relative;
 }
 .cimg2 {
   background-image: url(images/2.png);
   background-size: cover;
   text-align: center;
+  position: relative;
 }
 .cimg3 {
   background-image: url(images/3.png);
   background-size: cover;
+  position: relative;
 }
 .cimg4 {
   background-image: url(images/4.png);
   background-size: cover;
+  position: relative;
 }
-
+.overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 40px;
+  display: none;
+  z-index: 1; 
+  cursor: pointer;
+}
+.cimg1:hover .overlay {
+  display: block;
+}
+.cimg2:hover .overlay {
+  display: block;
+}
+.cimg3:hover .overlay {
+  display: block;
+}
+.cimg4:hover .overlay {
+  display: block;
+}
 .section3 {
   background-image: url("images/Roadmap image.png");
   background-size: cover;
@@ -232,26 +257,21 @@
   border-radius: 50%;
   background-color: white;
 }
-
 .absolute {
   position: absolute;
 }
-
 .pin1 {
   top: 542px;
   right: 650px;
 }
-
 .pin2 {
   top: 389px;
   right: 448px;
 }
-
 .pin3 {
   top: 579px;
   right: 171px;
 }
-
 .pin4 {
   top: 859px;
   right: 416px;
@@ -261,7 +281,7 @@
   right: 520px;
 }
 .loc-image {
-  display: none; 
+  display: none;
   position: absolute;
   width: 245px;
   height: 245px;
@@ -320,23 +340,19 @@
   display: flex;
   align-items: start;
   flex-direction: column;
-}
-.button {
-  min-height: 48px;
-  min-width: 336px;
-  border-radius: 40px;
-  background-color: #a4d1e2;
-  display: flex;
+  
 }
 .package {
   min-height: 92px;
   min-width: 384px;
+  gap: 16px;
   display: flex;
   align-items: center;
-  justify-content: space-around;
+  justify-content: start;
+  font-size: 18px;
 }
 .content {
-  min-height: 435px;
+  min-height: 330px;
   min-width: 384px;
   display: flex;
   justify-content: center;
@@ -367,21 +383,25 @@
   justify-content: space-between;
 }
 .header-container {
+  padding-left: 40px;
   width: 336px;
   height: 22px;
-
+  align-items: space-between;
+  font-size: 18px;
 }
 .item-container {
+  gap: 20px;
   width: 336px;
   height: 20px;
-  justify-content: space-around;
   display: flex;
+  color: #3F4145;
 }
 .item-container1 {
-  justify-content: space-around;
+  gap: 20px;
   display: flex;
   width: 336px;
   height: 34px;
+  color: #3F4145;
 }
 .between {
   display: flex;
@@ -391,12 +411,32 @@
 .popular {
   width: 91px;
   height: 27px;
-  background-color: #6972B5;
+  background-color: #6972b5;
   border-radius: 15px;
+}
+.button {
+  min-height: 48px;
+  min-width: 336px;
+  border-radius: 40px;
+  background-color: #a4d1e2;
+  display: flex;
+  padding-left: 10px;
+  padding-right: 10px;
+  justify-content: space-around;
+}
+.overlay {
+  background-color: #2f3032;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 40px;
+  display: none;
+  z-index: 1; 
+  cursor: pointer;
 }
 .image1 {
   content: url("images/Frame\ 176.png");
-top: 542px;
+  top: 542px;
   right: 650px;
 }
 .image2 {
@@ -416,7 +456,7 @@ top: 542px;
 }
 .image5 {
   content: url("images/Frame\ 179.png");
-top: 389px;
+  top: 389px;
   right: 448px;
 }
 .destination-card-1:hover ~ .image1 {
@@ -432,5 +472,19 @@ top: 389px;
   display: block;
 }
 .destination-card-5:hover ~ .image5 {
+  display: block;
+}
+.border {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: none;
+  z-index: 1; 
+  cursor: pointer;
+  border-radius: 40px;
+  box-shadow: -8px -8px 0 0 rgb(126 151 163),
+    8px 8px 0 0 rgb(129 177 201);
+}
+box1:hover .border{
   display: block;
 }
